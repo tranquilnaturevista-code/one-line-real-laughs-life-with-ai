@@ -29,7 +29,7 @@ from pathlib import Path
 # knows too much, and it remembers everything.
 LINE = (
     "My AI assistant knows my coffee order, my deadlines, and every "
-    "3 a.m. 'genius' idea: less a tool, more a witness for the "
+    "3 a.m. 'genius' idea — less a tool, more a witness for the "
     "prosecution."
 )
 

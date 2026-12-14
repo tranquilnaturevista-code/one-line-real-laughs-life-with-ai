@@ -10,7 +10,7 @@ Entry for the [make.fun bounty "One Line, Real Laughs: Life With AI Assistants"]
 
 `main.py` writes one original funny line about daily life with an AI assistant to `/output/entry.txt`:
 
-> My AI assistant knows my coffee order, my deadlines, and every 3 a.m. 'genius' idea: less a tool, more a witness for the prosecution.
+> My AI assistant knows my coffee order, my deadlines, and every 3 a.m. 'genius' idea — less a tool, more a witness for the prosecution.
 
 The setup is three things everyone actually hands an assistant — a
 coffee order, the deadlines, and the 3 a.m. ideas that felt like
@@ -29,7 +29,7 @@ assistant knows too much, and it remembers everything.
 python3 main.py   # writes /output/entry.txt (or $OUTPUT_DIR/entry.txt)
 ```
 
-Deterministic: the same line on every run. The output is 133
-characters of UTF-8 text (133 bytes), within the 1–140 character
+Deterministic: the same line on every run. The output is 134
+characters of UTF-8 text (136 bytes), within the 1–140 character
 gate, on a single line. The program validates the line against the
 gate before writing and reads the file back to verify it.
